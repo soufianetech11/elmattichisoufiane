@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>HTTP CUSTOM</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+      background-color: #000;
+      color: white;
+      direction: rtl;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px red, 0 0 10px blue, 0 0 15px green; }
+      25% { text-shadow: 0 0 5px green, 0 0 10px red, 0 0 15px cyan; }
+      50% { text-shadow: 0 0 5px cyan, 0 0 10px magenta, 0 0 15px yellow; }
+      75% { text-shadow: 0 0 5px orange, 0 0 10px lime, 0 0 15px red; }
+      100% { text-shadow: 0 0 5px red, 0 0 10px blue, 0 0 15px green; }
+    }
+
+    .title {
+      text-align: center;
+      font-size: 32px;
+      padding: 20px;
+      color: #fff;
+      animation: glow 3s infinite;
+    }
+
+    .frame {
+      margin: 20px auto;
+      padding: 15px;
+      width: 80%;
+      border: 2px solid #ff0040;
+      border-radius: 12px;
+      background-color: #111;
+      color: #00ffcc;
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+      position: relative;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+      box-shadow:
+        0 0 10px #ff0040,
+        0 0 20px #00ffff,
+        0 0 30px #ff00ff,
+        0 0 40px #0f0;
+      animation: glow 5s infinite;
+    }
+
+    .frame:hover {
+      border-color: #fff;
+      color: #fff;
+      background-color: #222;
+      box-shadow:
+        0 0 15px white,
+        0 0 25px red,
+        0 0 35px lime,
+        0 0 45px blue;
+    }
+
+    .menu {
+      margin-top: 30px;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .announcement {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 22px;
+      background-color: #222;
+      padding: 10px;
+      color: #00ffff;
+      text-shadow: 0 0 8px #0ff;
+      box-shadow:
+        0 0 10px #0ff,
+        0 0 20px #f0f,
+        0 0 30px #0f0,
+        0 0 40px #f00;
+      animation: glow 4s infinite;
+    }
+
+    .signature {
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff0040;
+      margin-top: 20px;
+      text-shadow: 0 0 8px #ff0040;
+      animation: glow 6s infinite;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="title">كل ما يخص تطبيق HTTP CUSTOM مع كل شيئ</div>
+
+  <div class="frame" onclick="window.open('https://www.instagram.com/reel/DMqLuV6tSSR/?igsh=MWR0dXl6YWQ5enJsMQ==', '_blank')">
+    كيفية تشغيل التطبيق
+  </div>
+
+  <div class="frame" onclick="toggleMenu()">
+    بدأ التشغيل
+  </div>
+
+  <div id="menu" class="menu">
+    <div class="frame" onclick="window.open('https://www.instagram.com/reel/DMqLuV6tSSR/?igsh=MWR0dXl6YWQ5enJsMQ==', '_blank')">
+      طريقة إنشاء كنفيك خاص بك
+    </div>
+    <div class="frame" onclick="window.open('https://www.instagram.com/reel/DMqAkJ9tLPI/?igsh=ajh2ZXFudDQxOWFi', '_blank')">
+      طريقة تفكيك كنفيكات
+    </div>
+    <div class="frame" onclick="alert('تحذث جاي إن شاء الله')">
+      طريقة إنشاء سيرفرات
+    </div>
+    <div class="frame" onclick="alert('تحديث جاي إن شاءالله')">
+      طريقة تصميم نوت إحترافي
+    </div>
+    <div class="frame" onclick="alert('تحديث جاي إن شاء الله')">
+      مواقع إنشاء سيرفرات
+    </div>
+    <div class="frame" onclick="alert('تحديث جاي إن شاءالله')">
+      طريقة تعديل صورة بنقاط في NOTE
+    </div>
+    <div class="frame" onclick="window.open('https://wa.me/212711164116', '_blank')">
+      التواصل عبر واتساب
+    </div>
+    <div class="frame" onclick="alert('الحديث القادم إن شاءالله')">
+      معلومات أخرى
+    </div>
+  </div>
+
+  <div class="announcement">
+    FREE PALESTINE 🇵🇸 🤍 فلسطين حرة 🇵🇸🤍
+  </div>
+
+  <div class="signature">
+    SOUFIANE ELMATTICHI
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.style.display = (menu.style.display === 'flex') ? 'none' : 'flex';
+    }
+  </script>
+
+</body>
+</html>
